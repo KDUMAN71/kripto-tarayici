@@ -4,38 +4,38 @@
  "evidence_scope": "EPISODE_LEVEL_SCREENING",
  "requires_time_slice_replay_before_production": true,
  "challenger": "trajectory_balanced",
- "calibration_n": 5182,
- "oos_n": 5794,
+ "calibration_n": 5187,
+ "oos_n": 5797,
  "checks": {
-  "oos_recall_noninferior": false,
+  "oos_recall_noninferior": true,
   "oos_precision_noninferior": true,
   "oos_avg_mfe_noninferior": true,
   "calibration_recall_not_worse": false
  },
  "oos_delta": {
-  "runner_recall": -0.0022650056625141413,
-  "precision": -0.0030816640986132127,
-  "avg_mfe_selected": 0.023100629212908785
+  "runner_recall": 0.0,
+  "precision": 0.0,
+  "avg_mfe_selected": 0.06453771041820566
  },
  "current_oos": {
-  "n": 2596,
-  "selected": 649,
+  "n": 2594,
+  "selected": 648,
   "runner_count": 883,
-  "runner_recall": 0.3250283125707814,
-  "precision": 0.4422187981510015,
-  "avg_mfe_selected": 13.033913905141322,
+  "runner_recall": 0.32276330690826727,
+  "precision": 0.4398148148148148,
+  "avg_mfe_selected": 13.002847150248169,
   "status": "EVALUATED"
  },
  "challenger_oos": {
-  "n": 2596,
-  "selected": 649,
+  "n": 2594,
+  "selected": 648,
   "runner_count": 883,
   "runner_recall": 0.32276330690826727,
-  "precision": 0.4391371340523883,
-  "avg_mfe_selected": 13.05701453435423,
+  "precision": 0.4398148148148148,
+  "avg_mfe_selected": 13.067384860666374,
   "status": "EVALUATED"
  },
- "archive_episode_n": 10799,
+ "archive_episode_n": 10801,
  "mode": "REVIEW_GATE_ONLY",
  "production_mutation": false
 }
