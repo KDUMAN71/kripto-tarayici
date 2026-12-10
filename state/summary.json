@@ -1,10 +1,10 @@
 {
- "generated_at": 1796936565,
+ "generated_at": 1796940174,
  "engine_version": "3.3",
- "last_ok_run": 1796936468,
+ "last_ok_run": 1796940060,
  "fail_count": 0,
  "known_symbols_count": 522,
- "open_signal_count": 25,
+ "open_signal_count": 27,
  "open_signals": [
   {
    "symbol": "NEARUSDT",
@@ -334,6 +334,31 @@
    "last_update": 1796875387
   },
   {
+   "symbol": "FIGHTUSDT",
+   "status": "EARLY",
+   "side": "LONG",
+   "price": 0.031701,
+   "trigger": 0.03099,
+   "sl": 0.030845109238112046,
+   "tp1": 0.03162,
+   "tp2": 0.031886,
+   "tp3": 0.032388,
+   "rr1": 4.348103300658954,
+   "rr2": 6.183969138714919,
+   "rr3": 9.648648276700312,
+   "risk_pct": 0.46754037395273873,
+   "score": 8,
+   "score_max": 13,
+   "setup_type": "breakout_retest",
+   "priority_setup": true,
+   "decision_bias": "LONG",
+   "decision_strength": "guclu",
+   "htf_support": 0.029888,
+   "htf_resistance": null,
+   "created": 1796940164,
+   "last_update": 1796940164
+  },
+  {
    "symbol": "SUIUSDT",
    "status": "WATCH",
    "side": "SHORT",
@@ -632,18 +657,34 @@
    "htf_resistance": 0.680436,
    "created": 1796925617,
    "last_update": 1796925617
+  },
+  {
+   "symbol": "DOGEUSDT",
+   "status": "WATCH",
+   "side": "SHORT",
+   "price": 0.04761,
+   "trigger": 0.04757931034482757,
+   "sl": 0.048625505149789104,
+   "tp1": 0.04297,
+   "tp2": 0.04153,
+   "tp3": null,
+   "rr1": 4.4057859233941,
+   "rr2": 5.78220262243606,
+   "rr3": null,
+   "risk_pct": 2.198843987815954,
+   "score": 9,
+   "score_max": 13,
+   "setup_type": "desc_triangle",
+   "priority_setup": false,
+   "decision_bias": "SHORT",
+   "decision_strength": "guclu",
+   "htf_support": 0.04153,
+   "htf_resistance": 0.04777,
+   "created": 1796940157,
+   "last_update": 1796940157
   }
  ],
  "scan_log": [
-  {
-   "ts": 1796594624,
-   "ok": true,
-   "symbols": 522,
-   "liquid": 286,
-   "candidates": 170,
-   "open_signals": 14,
-   "duration_s": 164
-  },
   {
    "ts": 1796598213,
    "ok": true,
@@ -1498,87 +1539,18 @@
    "candidates": 170,
    "open_signals": 25,
    "duration_s": 98
+  },
+  {
+   "ts": 1796940173,
+   "ok": true,
+   "symbols": 522,
+   "liquid": 265,
+   "candidates": 170,
+   "open_signals": 27,
+   "duration_s": 114
   }
  ],
  "log_last_24h": [
-  {
-   "t": 1796911346,
-   "sym": "ETHUSDT",
-   "event": "VETO",
-   "detail": "guclu HTF direnc bolgesinde (1474.04); kirilim/hold olmadan LONG yok"
-  },
-  {
-   "t": 1796911352,
-   "sym": "HYPEUSDT",
-   "event": "VETO",
-   "detail": "guclu HTF destek bolgesinde (63.3563); kirilim/hold olmadan SHORT yok"
-  },
-  {
-   "t": 1796911356,
-   "sym": "BNBUSDT",
-   "event": "VETO",
-   "detail": "guclu HTF destek bolgesinde (445.898); kirilim/hold olmadan SHORT yok"
-  },
-  {
-   "t": 1796911361,
-   "sym": "DOGEUSDT",
-   "event": "VETO",
-   "detail": "guclu HTF destek bolgesinde (0.04777); kirilim/hold olmadan SHORT yok"
-  },
-  {
-   "t": 1796911380,
-   "sym": "FETUSDT",
-   "event": "VETO",
-   "detail": "iki yonlu karar motoru SHORT tarafini guclu buldu"
-  },
-  {
-   "t": 1796911389,
-   "sym": "PUMPUSDT",
-   "event": "VETO",
-   "detail": "guclu HTF destek bolgesinde (0.00249313); kirilim/hold olmadan SHORT yok"
-  },
-  {
-   "t": 1796911394,
-   "sym": "XMRUSDT",
-   "event": "EARLY",
-   "detail": "SHORT @ 338.91"
-  },
-  {
-   "t": 1796911398,
-   "sym": "LITUSDT",
-   "event": "VETO",
-   "detail": "iki yonlu karar motoru SHORT tarafini guclu buldu"
-  },
-  {
-   "t": 1796911408,
-   "sym": "ZROUSDT",
-   "event": "VETO",
-   "detail": "iki yonlu karar motoru SHORT tarafini guclu buldu"
-  },
-  {
-   "t": 1796911412,
-   "sym": "DOTUSDT",
-   "event": "VETO",
-   "detail": "iki yonlu karar motoru SHORT tarafini guclu buldu"
-  },
-  {
-   "t": 1796911419,
-   "sym": "WLFIUSDT",
-   "event": "VETO",
-   "detail": "canli fiyat reclaim/breakdown seviyesini kaybetti"
-  },
-  {
-   "t": 1796911425,
-   "sym": "ASTERUSDT",
-   "event": "VETO",
-   "detail": "iki yonlu karar motoru SHORT tarafini guclu buldu"
-  },
-  {
-   "t": 1796911439,
-   "sym": "SYNUSDT",
-   "event": "PUMP_ALERT",
-   "detail": "vol 15.6x, 3h %9.6"
-  },
   {
    "t": 1796914873,
    "sym": "NEARUSDT",
@@ -2220,6 +2192,84 @@
    "sym": "DOGEUSDT",
    "event": "VETO",
    "detail": "ilk yapisal engel 0.05R (<1.5R)"
+  },
+  {
+   "t": 1796940068,
+   "sym": "HYPEUSDT",
+   "event": "VETO",
+   "detail": "guclu HTF destek bolgesinde (59.571); kirilim/hold olmadan SHORT yok"
+  },
+  {
+   "t": 1796940076,
+   "sym": "QNTUSDT",
+   "event": "VETO",
+   "detail": "guclu HTF destek bolgesinde (114.98); kirilim/hold olmadan SHORT yok"
+  },
+  {
+   "t": 1796940079,
+   "sym": "XRPUSDT",
+   "event": "VETO",
+   "detail": "ilk yapisal engel 0.09R (<1.5R)"
+  },
+  {
+   "t": 1796940084,
+   "sym": "SOLUSDT",
+   "event": "VETO",
+   "detail": "ilk yapisal engel 0.13R (<1.5R)"
+  },
+  {
+   "t": 1796940094,
+   "sym": "SUIUSDT",
+   "event": "VETO",
+   "detail": "guclu HTF destek bolgesinde (0.575228); kirilim/hold olmadan SHORT yok"
+  },
+  {
+   "t": 1796940101,
+   "sym": "APRUSDT",
+   "event": "VETO",
+   "detail": "1s hacim yetersiz (0.6595612495043723x)"
+  },
+  {
+   "t": 1796940111,
+   "sym": "XMRUSDT",
+   "event": "VETO",
+   "detail": "iki yonlu karar motoru SHORT tarafini guclu buldu"
+  },
+  {
+   "t": 1796940114,
+   "sym": "BNBUSDT",
+   "event": "VETO",
+   "detail": "guclu HTF direnc bolgesinde (445.898); kirilim/hold olmadan LONG yok"
+  },
+  {
+   "t": 1796940118,
+   "sym": "ENAUSDT",
+   "event": "VETO",
+   "detail": "guclu HTF destek bolgesinde (0.0939625); kirilim/hold olmadan SHORT yok"
+  },
+  {
+   "t": 1796940121,
+   "sym": "WLDUSDT",
+   "event": "VETO",
+   "detail": "guclu HTF destek bolgesinde (0.200868); kirilim/hold olmadan SHORT yok"
+  },
+  {
+   "t": 1796940149,
+   "sym": "ETHUSDT",
+   "event": "VETO",
+   "detail": "guclu HTF direnc bolgesinde (1474.04); kirilim/hold olmadan LONG yok"
+  },
+  {
+   "t": 1796940157,
+   "sym": "DOGEUSDT",
+   "event": "WATCH",
+   "detail": "SHORT @ 0.04761"
+  },
+  {
+   "t": 1796940164,
+   "sym": "FIGHTUSDT",
+   "event": "EARLY",
+   "detail": "LONG @ 0.031701"
   }
  ],
  "trades_stats": {
