@@ -575,11 +575,11 @@
   {
    "candidate_id": "AEROUSDT-1797570203-21baf0",
    "symbol": "AEROUSDT",
-   "status": "EARLY",
-   "class": "UNCLASSIFIED",
+   "status": "EXPIRED",
+   "class": "VALID_REJECT",
    "evidence": {
-    "outcome": "EARLY",
-    "reason": "",
+    "outcome": "EXPIRED",
+    "reason": "pretrade expiry",
     "mfe_pct": 0.0
    }
   },
@@ -674,11 +674,11 @@
   {
    "candidate_id": "BABYUSDT-1797786145-933f11",
    "symbol": "BABYUSDT",
-   "status": "PRE_RUNNER",
-   "class": "UNCLASSIFIED",
+   "status": "PRE_RUNNER_EXPIRED",
+   "class": "VALID_REJECT",
    "evidence": {
-    "outcome": "PRE_RUNNER",
-    "reason": "",
+    "outcome": "PRE_RUNNER_EXPIRED",
+    "reason": "hidden watchlist stale/max-age",
     "mfe_pct": 0.0
    }
   },
@@ -701,7 +701,7 @@
    "evidence": {
     "outcome": "PRE_RUNNER_EXPIRED",
     "reason": "hidden watchlist stale/max-age",
-    "mfe_pct": 1.1991489910386182
+    "mfe_pct": 1.5408419831087636
    }
   },
   {
@@ -1009,7 +1009,7 @@
    "evidence": {
     "outcome": "PRE_RUNNER_EXPIRED",
     "reason": "hidden watchlist stale/max-age",
-    "mfe_pct": 5.617977528089889
+    "mfe_pct": 6.588355464759957
    }
   },
   {
@@ -1093,11 +1093,11 @@
    "candidate_id": "NIGHTUSDT-1798066919-5fb319",
    "symbol": "NIGHTUSDT",
    "status": "PRE_RUNNER_EXPIRED",
-   "class": "VALID_REJECT",
+   "class": "MISSED_RUNNER",
    "evidence": {
     "outcome": "PRE_RUNNER_EXPIRED",
     "reason": "hidden watchlist stale/max-age",
-    "mfe_pct": 8.104395604395608
+    "mfe_pct": 10.192307692307686
    }
   },
   {
@@ -1174,7 +1174,7 @@
    "evidence": {
     "outcome": "EXPIRED",
     "reason": "pretrade expiry",
-    "mfe_pct": 5.471926161960223
+    "mfe_pct": 5.548840786726732
    }
   },
   {
@@ -1263,17 +1263,6 @@
     "outcome": "PRE_RUNNER",
     "reason": "",
     "mfe_pct": 0.0
-   }
-  },
-  {
-   "candidate_id": "FOGOUSDT-1798117350-c5903c",
-   "symbol": "FOGOUSDT",
-   "status": "REJECTED",
-   "class": "VALID_REJECT",
-   "evidence": {
-    "outcome": "REJECTED",
-    "reason": "structural geometry minimum risk/r:r kosullarini saglamiyor",
-    "mfe_pct": 6.753645433614733
    }
   },
   {
@@ -1386,39 +1375,6 @@
    }
   },
   {
-   "candidate_id": "MMTUSDT-1798156979-bf4d4c",
-   "symbol": "MMTUSDT",
-   "status": "REJECTED",
-   "class": "VALID_REJECT",
-   "evidence": {
-    "outcome": "REJECTED",
-    "reason": "guclu htf destek bolgesinde (0.149024); kirilim/hold olmadan short yok",
-    "mfe_pct": 0.0
-   }
-  },
-  {
-   "candidate_id": "PROMUSDT-1798160539-b5bd3c",
-   "symbol": "PROMUSDT",
-   "status": "PRE_RUNNER_EXPIRED",
-   "class": "VALID_REJECT",
-   "evidence": {
-    "outcome": "PRE_RUNNER_EXPIRED",
-    "reason": "hidden watchlist stale/max-age",
-    "mfe_pct": 3.306973400431342
-   }
-  },
-  {
-   "candidate_id": "BATUSDT-1798160553-5cca84",
-   "symbol": "BATUSDT",
-   "status": "PRE_RUNNER_EXPIRED",
-   "class": "MISSED_RUNNER",
-   "evidence": {
-    "outcome": "PRE_RUNNER_EXPIRED",
-    "reason": "hidden watchlist stale/max-age",
-    "mfe_pct": 11.419274868298732
-   }
-  },
-  {
    "candidate_id": "PREDICTUSDT-1798160559-dcdcdc",
    "symbol": "PREDICTUSDT",
    "status": "PRE_RUNNER_EXPIRED",
@@ -1427,72 +1383,6 @@
     "outcome": "PRE_RUNNER_EXPIRED",
     "reason": "hidden watchlist stale/max-age",
     "mfe_pct": 4.097329044888826
-   }
-  },
-  {
-   "candidate_id": "COMPUSDT-1798160562-289384",
-   "symbol": "COMPUSDT",
-   "status": "PRE_RUNNER_EXPIRED",
-   "class": "VALID_REJECT",
-   "evidence": {
-    "outcome": "PRE_RUNNER_EXPIRED",
-    "reason": "hidden watchlist stale/max-age",
-    "mfe_pct": 1.771653543307084
-   }
-  },
-  {
-   "candidate_id": "HOMEUSDT-1798160575-b5e052",
-   "symbol": "HOMEUSDT",
-   "status": "CANCELLED",
-   "class": "VALID_REJECT",
-   "evidence": {
-    "outcome": "CANCELLED",
-    "reason": "structural invalidation",
-    "mfe_pct": 0.0
-   }
-  },
-  {
-   "candidate_id": "NEARUSDT-1798160579-f55a91",
-   "symbol": "NEARUSDT",
-   "status": "REJECTED",
-   "class": "VALID_REJECT",
-   "evidence": {
-    "outcome": "REJECTED",
-    "reason": "guclu htf direnc bolgesinde (2.28122); kirilim/hold olmadan long yok",
-    "mfe_pct": 0.0
-   }
-  },
-  {
-   "candidate_id": "FIGHTUSDT-1798160593-2df276",
-   "symbol": "FIGHTUSDT",
-   "status": "REJECTED",
-   "class": "VALID_REJECT",
-   "evidence": {
-    "outcome": "REJECTED",
-    "reason": "ilk yapisal engel 0.20r (<1.5r)",
-    "mfe_pct": 0.0
-   }
-  },
-  {
-   "candidate_id": "RENDERUSDT-1798164121-61cddf",
-   "symbol": "RENDERUSDT",
-   "status": "PRE_RUNNER_EXPIRED",
-   "class": "VALID_REJECT",
-   "evidence": {
-    "outcome": "PRE_RUNNER_EXPIRED",
-    "reason": "hidden watchlist stale/max-age",
-    "mfe_pct": 4.653371320037981
-   }
-  },
-  {
-   "candidate_id": "GRAMUSDT-1798164122-05747f",
-   "symbol": "GRAMUSDT",
-   "status": "PRE_RUNNER_EXPIRED",
-   "class": "VALID_REJECT",
-   "evidence": {
-    "outcome": "PRE_RUNNER_EXPIRED",
-    "reason": "hidden watchlist stale/max-age",
-    "mfe_pct": 2.1550555706153465
    }
   },
   {
@@ -1514,28 +1404,6 @@
    "evidence": {
     "outcome": "PRE_RUNNER",
     "reason": "",
-    "mfe_pct": 0.0
-   }
-  },
-  {
-   "candidate_id": "BTWUSDT-1798164155-e3963a",
-   "symbol": "BTWUSDT",
-   "status": "REJECTED",
-   "class": "VALID_REJECT",
-   "evidence": {
-    "outcome": "REJECTED",
-    "reason": "guclu htf destek bolgesinde (0.870333); kirilim/hold olmadan short yok",
-    "mfe_pct": 0.0
-   }
-  },
-  {
-   "candidate_id": "XLMUSDT-1798164194-e11735",
-   "symbol": "XLMUSDT",
-   "status": "REJECTED",
-   "class": "VALID_REJECT",
-   "evidence": {
-    "outcome": "REJECTED",
-    "reason": "guclu htf destek bolgesinde (0.116418); kirilim/hold olmadan short yok",
     "mfe_pct": 0.0
    }
   },
@@ -1839,11 +1707,11 @@
   {
    "candidate_id": "TNSRUSDT-1798178560-1a3391",
    "symbol": "TNSRUSDT",
-   "status": "PRE_RUNNER",
-   "class": "UNCLASSIFIED",
+   "status": "PRE_RUNNER_EXPIRED",
+   "class": "VALID_REJECT",
    "evidence": {
-    "outcome": "PRE_RUNNER",
-    "reason": "",
+    "outcome": "PRE_RUNNER_EXPIRED",
+    "reason": "hidden watchlist stale/max-age",
     "mfe_pct": 0.0
    }
   },
@@ -2247,11 +2115,11 @@
    "candidate_id": "PUMPUSDT-1798196567-469030",
    "symbol": "PUMPUSDT",
    "status": "EXPIRED",
-   "class": "VALID_REJECT",
+   "class": "MISSED_RUNNER",
    "evidence": {
     "outcome": "EXPIRED",
     "reason": "pretrade expiry",
-    "mfe_pct": 5.188527231711252
+    "mfe_pct": 12.342893973573963
    }
   },
   {
@@ -2423,11 +2291,11 @@
    "candidate_id": "AIOTUSDT-1798207347-af826e",
    "symbol": "AIOTUSDT",
    "status": "REJECTED",
-   "class": "VALID_REJECT",
+   "class": "MISSED_RUNNER",
    "evidence": {
     "outcome": "REJECTED",
     "reason": "guclu htf direnc bolgesinde (0.052155); kirilim/hold olmadan long yok",
-    "mfe_pct": 0.0
+    "mfe_pct": 23.682440008970623
    }
   },
   {
@@ -2647,7 +2515,7 @@
    "evidence": {
     "outcome": "PRE_RUNNER_EXPIRED",
     "reason": "hidden watchlist stale/max-age",
-    "mfe_pct": 3.1527249683143204
+    "mfe_pct": 3.6596958174904826
    }
   },
   {
@@ -2900,7 +2768,7 @@
    "evidence": {
     "outcome": "PRE_RUNNER_EXPIRED",
     "reason": "hidden watchlist stale/max-age",
-    "mfe_pct": 1.9980019980019996
+    "mfe_pct": 2.3976023976024
    }
   },
   {
@@ -3043,7 +2911,7 @@
    "evidence": {
     "outcome": "PRE_RUNNER_EXPIRED",
     "reason": "hidden watchlist stale/max-age",
-    "mfe_pct": 2.7675276752767517
+    "mfe_pct": 2.9750922509225077
    }
   },
   {
@@ -3478,11 +3346,11 @@
   {
    "candidate_id": "ZECUSDT-1798250518-e4eea0",
    "symbol": "ZECUSDT",
-   "status": "EARLY",
-   "class": "UNCLASSIFIED",
+   "status": "CANCELLED",
+   "class": "VALID_REJECT",
    "evidence": {
-    "outcome": "EARLY",
-    "reason": "",
+    "outcome": "CANCELLED",
+    "reason": "structural invalidation",
     "mfe_pct": 0.0
    }
   },
@@ -3544,11 +3412,11 @@
   {
    "candidate_id": "MONUSDT-1798254199-76b1c0",
    "symbol": "MONUSDT",
-   "status": "EARLY",
-   "class": "UNCLASSIFIED",
+   "status": "EXPIRED",
+   "class": "VALID_REJECT",
    "evidence": {
-    "outcome": "EARLY",
-    "reason": "",
+    "outcome": "EXPIRED",
+    "reason": "pretrade expiry",
     "mfe_pct": 0.0
    }
   },
@@ -3571,7 +3439,7 @@
    "evidence": {
     "outcome": "PRE_RUNNER_EXPIRED",
     "reason": "hidden watchlist stale/max-age",
-    "mfe_pct": 1.9275250578257532
+    "mfe_pct": 2.081727062451807
    }
   },
   {
@@ -3648,7 +3516,7 @@
    "evidence": {
     "outcome": "PRE_RUNNER_EXPIRED",
     "reason": "hidden watchlist stale/max-age",
-    "mfe_pct": 7.95283492222779
+    "mfe_pct": 8.028098344204713
    }
   },
   {
@@ -3698,11 +3566,11 @@
   {
    "candidate_id": "DOTUSDT-1798261374-a0aedf",
    "symbol": "DOTUSDT",
-   "status": "EARLY",
-   "class": "UNCLASSIFIED",
+   "status": "EXPIRED",
+   "class": "VALID_REJECT",
    "evidence": {
-    "outcome": "EARLY",
-    "reason": "",
+    "outcome": "EXPIRED",
+    "reason": "pretrade expiry",
     "mfe_pct": 0.0
    }
   },
@@ -3780,7 +3648,7 @@
    "evidence": {
     "outcome": "PRE_RUNNER_EXPIRED",
     "reason": "hidden watchlist stale/max-age",
-    "mfe_pct": 6.466023983070763
+    "mfe_pct": 9.922407712203155
    }
   },
   {
@@ -4209,7 +4077,7 @@
    "evidence": {
     "outcome": "PRE_RUNNER_EXPIRED",
     "reason": "hidden watchlist stale/max-age",
-    "mfe_pct": 3.4308033357964716
+    "mfe_pct": 4.127520320912068
    }
   },
   {
@@ -4352,7 +4220,7 @@
    "evidence": {
     "outcome": "PRE_RUNNER_EXPIRED",
     "reason": "hidden watchlist stale/max-age",
-    "mfe_pct": 2.945878054350307
+    "mfe_pct": 3.6766385019410834
    }
   },
   {
@@ -4374,7 +4242,7 @@
    "evidence": {
     "outcome": "PRE_RUNNER_EXPIRED",
     "reason": "hidden watchlist stale/max-age",
-    "mfe_pct": 1.026392961876842
+    "mfe_pct": 1.173020527859245
    }
   },
   {
@@ -4682,7 +4550,7 @@
    "evidence": {
     "outcome": "PRE_RUNNER_EXPIRED",
     "reason": "hidden watchlist stale/max-age",
-    "mfe_pct": 1.5206372194062283
+    "mfe_pct": 1.8826937002172326
    }
   },
   {
@@ -4693,7 +4561,7 @@
    "evidence": {
     "outcome": "PRE_RUNNER_EXPIRED",
     "reason": "hidden watchlist stale/max-age",
-    "mfe_pct": 0.4029550033579536
+    "mfe_pct": 0.6044325050369362
    }
   },
   {
@@ -4715,7 +4583,7 @@
    "evidence": {
     "outcome": "PRE_RUNNER_EXPIRED",
     "reason": "hidden watchlist stale/max-age",
-    "mfe_pct": 0.9055627425614456
+    "mfe_pct": 1.423027166882275
    }
   },
   {
@@ -4737,7 +4605,7 @@
    "evidence": {
     "outcome": "CANCELLED",
     "reason": "structural invalidation",
-    "mfe_pct": 1.2072211762099985
+    "mfe_pct": 3.1786465832318216
    }
   },
   {
@@ -4759,7 +4627,7 @@
    "evidence": {
     "outcome": "PRE_RUNNER_EXPIRED",
     "reason": "hidden watchlist stale/max-age",
-    "mfe_pct": 0.0
+    "mfe_pct": 1.3804303694681386
    }
   },
   {
@@ -4770,7 +4638,7 @@
    "evidence": {
     "outcome": "PRE_RUNNER_EXPIRED",
     "reason": "hidden watchlist stale/max-age",
-    "mfe_pct": 1.0219724067450044
+    "mfe_pct": 1.379662749105764
    }
   },
   {
@@ -4798,22 +4666,22 @@
   {
    "candidate_id": "ENAUSDT-1798304557-9b9f1f",
    "symbol": "ENAUSDT",
-   "status": "PRE_RUNNER",
-   "class": "UNCLASSIFIED",
+   "status": "REJECTED",
+   "class": "VALID_REJECT",
    "evidence": {
-    "outcome": "PRE_RUNNER",
-    "reason": "",
+    "outcome": "REJECTED",
+    "reason": "guclu htf direnc bolgesinde (0.13403); kirilim/hold olmadan long yok",
     "mfe_pct": 0.0
    }
   },
   {
    "candidate_id": "EIGENUSDT-1798308103-decbca",
    "symbol": "EIGENUSDT",
-   "status": "PRE_RUNNER",
-   "class": "UNCLASSIFIED",
+   "status": "PRE_RUNNER_EXPIRED",
+   "class": "VALID_REJECT",
    "evidence": {
-    "outcome": "PRE_RUNNER",
-    "reason": "",
+    "outcome": "PRE_RUNNER_EXPIRED",
+    "reason": "hidden watchlist stale/max-age",
     "mfe_pct": 0.0
    }
   },
@@ -4902,7 +4770,7 @@
    "evidence": {
     "outcome": "PRE_RUNNER_EXPIRED",
     "reason": "hidden watchlist stale/max-age",
-    "mfe_pct": 1.5619967793880927
+    "mfe_pct": 2.077294685990337
    }
   },
   {
@@ -5100,7 +4968,7 @@
    "evidence": {
     "outcome": "PRE_RUNNER_EXPIRED",
     "reason": "hidden watchlist stale/max-age",
-    "mfe_pct": 132.8205381875742
+    "mfe_pct": 136.82726553225166
    }
   },
   {
@@ -5117,11 +4985,11 @@
   {
    "candidate_id": "ATUSDT-1798318940-7f780a",
    "symbol": "ATUSDT",
-   "status": "EARLY",
-   "class": "UNCLASSIFIED",
+   "status": "CANCELLED",
+   "class": "VALID_REJECT",
    "evidence": {
-    "outcome": "EARLY",
-    "reason": "",
+    "outcome": "CANCELLED",
+    "reason": "structural invalidation",
     "mfe_pct": 0.0
    }
   },
@@ -5144,7 +5012,7 @@
    "evidence": {
     "outcome": "PRE_RUNNER_EXPIRED",
     "reason": "hidden watchlist stale/max-age",
-    "mfe_pct": 2.5182573659027976
+    "mfe_pct": 2.9589524049357907
    }
   },
   {
@@ -5232,7 +5100,7 @@
    "evidence": {
     "outcome": "PRE_RUNNER_EXPIRED",
     "reason": "hidden watchlist stale/max-age",
-    "mfe_pct": 0.09767807623856528
+    "mfe_pct": 0.10126512423602976
    }
   },
   {
@@ -5584,7 +5452,7 @@
    "evidence": {
     "outcome": "PRE_RUNNER_EXPIRED",
     "reason": "hidden watchlist stale/max-age",
-    "mfe_pct": 0.0
+    "mfe_pct": 3.007518796992468
    }
   },
   {
@@ -5628,7 +5496,7 @@
    "evidence": {
     "outcome": "PRE_RUNNER_EXPIRED",
     "reason": "hidden watchlist stale/max-age",
-    "mfe_pct": 7.226513830052331
+    "mfe_pct": 7.301270869673565
    }
   },
   {
@@ -5969,7 +5837,7 @@
    "evidence": {
     "outcome": "PRE_RUNNER_EXPIRED",
     "reason": "hidden watchlist stale/max-age",
-    "mfe_pct": 0.0
+    "mfe_pct": 0.1537279016141367
    }
   },
   {
@@ -6008,11 +5876,11 @@
   {
    "candidate_id": "ARBUSDT-1798358578-22b6c9",
    "symbol": "ARBUSDT",
-   "status": "PRE_RUNNER",
-   "class": "UNCLASSIFIED",
+   "status": "REJECTED",
+   "class": "VALID_REJECT",
    "evidence": {
-    "outcome": "PRE_RUNNER",
-    "reason": "",
+    "outcome": "REJECTED",
+    "reason": "guclu htf direnc bolgesinde (0.104347); kirilim/hold olmadan long yok",
     "mfe_pct": 0.0
    }
   },
@@ -6145,7 +6013,7 @@
    "evidence": {
     "outcome": "PRE_RUNNER_EXPIRED",
     "reason": "hidden watchlist stale/max-age",
-    "mfe_pct": 0.0
+    "mfe_pct": 2.6356192425793328
    }
   },
   {
@@ -6167,7 +6035,7 @@
    "evidence": {
     "outcome": "PRE_RUNNER_EXPIRED",
     "reason": "hidden watchlist stale/max-age",
-    "mfe_pct": 0.0
+    "mfe_pct": 0.4995458673932742
    }
   },
   {
@@ -6217,11 +6085,11 @@
   {
    "candidate_id": "LTCUSDT-1798372990-d44448",
    "symbol": "LTCUSDT",
-   "status": "PRE_RUNNER",
-   "class": "UNCLASSIFIED",
+   "status": "REJECTED",
+   "class": "VALID_REJECT",
    "evidence": {
-    "outcome": "PRE_RUNNER",
-    "reason": "",
+    "outcome": "REJECTED",
+    "reason": "guclu htf direnc bolgesinde (42.8054); kirilim/hold olmadan long yok",
     "mfe_pct": 0.0
    }
   },
@@ -6371,11 +6239,11 @@
   {
    "candidate_id": "NEARUSDT-1798380151-215b9d",
    "symbol": "NEARUSDT",
-   "status": "PRE_RUNNER",
-   "class": "UNCLASSIFIED",
+   "status": "REJECTED",
+   "class": "VALID_REJECT",
    "evidence": {
-    "outcome": "PRE_RUNNER",
-    "reason": "",
+    "outcome": "REJECTED",
+    "reason": "guclu htf direnc bolgesinde (2.2544); kirilim/hold olmadan long yok",
     "mfe_pct": 0.0
    }
   },
@@ -6437,10 +6305,10 @@
   {
    "candidate_id": "DOGEUSDT-1798383756-7300ce",
    "symbol": "DOGEUSDT",
-   "status": "PRE_RUNNER",
+   "status": "WATCH",
    "class": "UNCLASSIFIED",
    "evidence": {
-    "outcome": "PRE_RUNNER",
+    "outcome": "WATCH",
     "reason": "",
     "mfe_pct": 0.0
    }
@@ -6598,12 +6466,144 @@
     "reason": "",
     "mfe_pct": 0.0
    }
+  },
+  {
+   "candidate_id": "CTRUSDT-1798394530-aa3a05",
+   "symbol": "CTRUSDT",
+   "status": "PRE_RUNNER",
+   "class": "UNCLASSIFIED",
+   "evidence": {
+    "outcome": "PRE_RUNNER",
+    "reason": "",
+    "mfe_pct": 0.0
+   }
+  },
+  {
+   "candidate_id": "UBUSDT-1798394533-eccfd0",
+   "symbol": "UBUSDT",
+   "status": "PRE_RUNNER",
+   "class": "UNCLASSIFIED",
+   "evidence": {
+    "outcome": "PRE_RUNNER",
+    "reason": "",
+    "mfe_pct": 0.0
+   }
+  },
+  {
+   "candidate_id": "EGLDUSDT-1798394535-1ca830",
+   "symbol": "EGLDUSDT",
+   "status": "PRE_RUNNER",
+   "class": "UNCLASSIFIED",
+   "evidence": {
+    "outcome": "PRE_RUNNER",
+    "reason": "",
+    "mfe_pct": 0.0
+   }
+  },
+  {
+   "candidate_id": "ZECUSDT-1798394538-feb562",
+   "symbol": "ZECUSDT",
+   "status": "PRE_RUNNER",
+   "class": "UNCLASSIFIED",
+   "evidence": {
+    "outcome": "PRE_RUNNER",
+    "reason": "",
+    "mfe_pct": 0.0
+   }
+  },
+  {
+   "candidate_id": "SOLUSDT-1798394540-0ab52e",
+   "symbol": "SOLUSDT",
+   "status": "PRE_RUNNER",
+   "class": "UNCLASSIFIED",
+   "evidence": {
+    "outcome": "PRE_RUNNER",
+    "reason": "",
+    "mfe_pct": 0.0
+   }
+  },
+  {
+   "candidate_id": "AIOTUSDT-1798394562-8c361a",
+   "symbol": "AIOTUSDT",
+   "status": "PRE_RUNNER",
+   "class": "UNCLASSIFIED",
+   "evidence": {
+    "outcome": "PRE_RUNNER",
+    "reason": "",
+    "mfe_pct": 0.0
+   }
+  },
+  {
+   "candidate_id": "CATIUSDT-1798394570-a140da",
+   "symbol": "CATIUSDT",
+   "status": "PRE_RUNNER",
+   "class": "UNCLASSIFIED",
+   "evidence": {
+    "outcome": "PRE_RUNNER",
+    "reason": "",
+    "mfe_pct": 0.0
+   }
+  },
+  {
+   "candidate_id": "ATUSDT-1798394573-971b01",
+   "symbol": "ATUSDT",
+   "status": "PRE_RUNNER",
+   "class": "UNCLASSIFIED",
+   "evidence": {
+    "outcome": "PRE_RUNNER",
+    "reason": "",
+    "mfe_pct": 0.0
+   }
+  },
+  {
+   "candidate_id": "THEUSDT-1798394586-41d1f6",
+   "symbol": "THEUSDT",
+   "status": "PRE_RUNNER",
+   "class": "UNCLASSIFIED",
+   "evidence": {
+    "outcome": "PRE_RUNNER",
+    "reason": "",
+    "mfe_pct": 0.0
+   }
+  },
+  {
+   "candidate_id": "IDOLUSDT-1798394596-a5fb3a",
+   "symbol": "IDOLUSDT",
+   "status": "EARLY",
+   "class": "UNCLASSIFIED",
+   "evidence": {
+    "outcome": "EARLY",
+    "reason": "",
+    "mfe_pct": 0.0
+   }
+  },
+  {
+   "candidate_id": "VVVUSDT-1798394597-c86160",
+   "symbol": "VVVUSDT",
+   "status": "PRE_RUNNER",
+   "class": "UNCLASSIFIED",
+   "evidence": {
+    "outcome": "PRE_RUNNER",
+    "reason": "",
+    "mfe_pct": 0.0
+   }
+  },
+  {
+   "candidate_id": "DIAUSDT-1798394600-c54567",
+   "symbol": "DIAUSDT",
+   "status": "PRE_RUNNER",
+   "class": "UNCLASSIFIED",
+   "evidence": {
+    "outcome": "PRE_RUNNER",
+    "reason": "",
+    "mfe_pct": 0.0
+   }
   }
  ],
  "counts": {
   "UNCLASSIFIED": 274,
-  "MISSED_RUNNER": 15,
-  "VALID_REJECT": 310,
+  "MISSED_RUNNER": 17,
+  "VALID_REJECT": 308,
   "LATE_DETECTION": 1
  },
  "total": 600
