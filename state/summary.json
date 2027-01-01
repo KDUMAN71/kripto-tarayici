@@ -1,36 +1,11 @@
 {
- "generated_at": 1798763070,
+ "generated_at": 1798790993,
  "engine_version": "3.3",
- "last_ok_run": 1798762902,
+ "last_ok_run": 1798790792,
  "fail_count": 0,
  "known_symbols_count": 517,
  "open_signal_count": 11,
  "open_signals": [
-  {
-   "symbol": "ARBUSDT",
-   "status": "EARLY",
-   "side": "SHORT",
-   "price": 0.09758,
-   "trigger": 0.09921,
-   "sl": 0.1013975117448378,
-   "tp1": 0.09592,
-   "tp2": 0.09437,
-   "tp3": null,
-   "rr1": 1.503991924964024,
-   "rr2": 2.2125595491872003,
-   "rr3": null,
-   "risk_pct": 2.204930697346832,
-   "score": 7,
-   "score_max": 13,
-   "setup_type": "breakout_retest",
-   "priority_setup": true,
-   "decision_bias": "SHORT",
-   "decision_strength": "guclu",
-   "htf_support": 0.09582136666666667,
-   "htf_resistance": 0.09778045,
-   "created": 1798639882,
-   "last_update": 1798639882
-  },
   {
    "symbol": "XMRUSDT",
    "status": "EARLY",
@@ -55,31 +30,6 @@
    "htf_resistance": 405.995,
    "created": 1798684448,
    "last_update": 1798684448
-  },
-  {
-   "symbol": "YBUSDT",
-   "status": "EARLY",
-   "side": "LONG",
-   "price": 0.0611,
-   "trigger": 0.05996,
-   "sl": 0.05918664355272902,
-   "tp1": 0.06119,
-   "tp2": 0.06196,
-   "tp3": 0.06311,
-   "rr1": 1.5904697042876226,
-   "rr2": 2.586129600467677,
-   "rr3": 4.073154120736588,
-   "risk_pct": 1.2897872702984992,
-   "score": 8,
-   "score_max": 13,
-   "setup_type": "breakout_retest",
-   "priority_setup": true,
-   "decision_bias": "LONG",
-   "decision_strength": "guclu",
-   "htf_support": 0.05908873350772398,
-   "htf_resistance": 0.0634147190725299,
-   "created": 1798639861,
-   "last_update": 1798639861
   },
   {
    "symbol": "EDENUSDT",
@@ -280,18 +230,59 @@
    "htf_resistance": 1.3994605,
    "created": 1798763054,
    "last_update": 1798763054
+  },
+  {
+   "symbol": "C98USDT",
+   "status": "EARLY",
+   "side": "LONG",
+   "price": 0.008227,
+   "trigger": 0.008099,
+   "sl": 0.007952614087153006,
+   "tp1": 0.008357,
+   "tp2": 0.009429,
+   "tp3": 0.010398,
+   "rr1": 1.762464672879185,
+   "rr2": 9.085573701276433,
+   "rr3": 15.705063112206401,
+   "risk_pct": 1.8074566347326186,
+   "score": 9,
+   "score_max": 13,
+   "setup_type": "breakout_retest",
+   "priority_setup": true,
+   "decision_bias": "LONG",
+   "decision_strength": "guclu",
+   "htf_support": 0.008166666666666668,
+   "htf_resistance": 0.009095,
+   "created": 1798790871,
+   "last_update": 1798790871
+  },
+  {
+   "symbol": "TIAUSDT",
+   "status": "EARLY",
+   "side": "LONG",
+   "price": 0.2548,
+   "trigger": 0.2502,
+   "sl": 0.2465299575374814,
+   "tp1": 0.2558,
+   "tp2": 0.259,
+   "tp3": 0.2617,
+   "rr1": 1.5258679040342797,
+   "rr2": 2.397792420625284,
+   "rr3": 3.1334787314989425,
+   "risk_pct": 1.4668435101992772,
+   "score": 9,
+   "score_max": 13,
+   "setup_type": "double_bottom",
+   "priority_setup": true,
+   "decision_bias": "WAIT",
+   "decision_strength": "zayif/karisik",
+   "htf_support": 0.2529764,
+   "htf_resistance": 0.2602333504037807,
+   "created": 1798790942,
+   "last_update": 1798790942
   }
  ],
  "scan_log": [
-  {
-   "ts": 1798185786,
-   "ok": true,
-   "symbols": 517,
-   "liquid": 266,
-   "candidates": 170,
-   "open_signals": 29,
-   "duration_s": 123
-  },
   {
    "ts": 1798189387,
    "ok": true,
@@ -1146,147 +1137,18 @@
    "candidates": 170,
    "open_signals": 11,
    "duration_s": 169
+  },
+  {
+   "ts": 1798790993,
+   "ok": true,
+   "symbols": 517,
+   "liquid": 287,
+   "candidates": 170,
+   "open_signals": 11,
+   "duration_s": 202
   }
  ],
  "log_last_24h": [
-  {
-   "t": 1798684356,
-   "sym": "ARBUSDT",
-   "event": "VETO",
-   "detail": "guclu HTF direnc bolgesinde (0.100888); kirilim/hold olmadan LONG yok"
-  },
-  {
-   "t": 1798684358,
-   "sym": "LINKUSDT",
-   "event": "CANCELLED",
-   "detail": "1h close 7.817 invalidation beyond"
-  },
-  {
-   "t": 1798684361,
-   "sym": "BCHUSDT",
-   "event": "CANCELLED",
-   "detail": "1h close 189.58 invalidation beyond"
-  },
-  {
-   "t": 1798684363,
-   "sym": "BNBUSDT",
-   "event": "MISSED_SILENT",
-   "detail": "trigger 461.265, price 472.48"
-  },
-  {
-   "t": 1798684369,
-   "sym": "DOGEUSDT",
-   "event": "VETO",
-   "detail": "guclu HTF direnc bolgesinde (0.0479226); kirilim/hold olmadan LONG yok"
-  },
-  {
-   "t": 1798684369,
-   "sym": "DOGEUSDT",
-   "event": "CANCELLED",
-   "detail": "1h close 0.04768 invalidation beyond"
-  },
-  {
-   "t": 1798684372,
-   "sym": "EDENUSDT",
-   "event": "VETO",
-   "detail": "guclu HTF direnc bolgesinde (0.05055); kirilim/hold olmadan LONG yok"
-  },
-  {
-   "t": 1798684416,
-   "sym": "DOGEUSDT",
-   "event": "VETO",
-   "detail": "guclu HTF direnc bolgesinde (0.0479226); kirilim/hold olmadan LONG yok"
-  },
-  {
-   "t": 1798684448,
-   "sym": "XMRUSDT",
-   "event": "EARLY",
-   "detail": "LONG @ 396.6"
-  },
-  {
-   "t": 1798684451,
-   "sym": "BANKUSDT",
-   "event": "EARLY",
-   "detail": "LONG @ 0.01604"
-  },
-  {
-   "t": 1798684456,
-   "sym": "FILUSDT",
-   "event": "EARLY",
-   "detail": "LONG @ 0.4578"
-  },
-  {
-   "t": 1798684466,
-   "sym": "FETUSDT",
-   "event": "VETO",
-   "detail": "guclu HTF destek bolgesinde (0.0740457); kirilim/hold olmadan SHORT yok"
-  },
-  {
-   "t": 1798684474,
-   "sym": "DOTUSDT",
-   "event": "VETO",
-   "detail": "guclu HTF destek bolgesinde (0.545527); kirilim/hold olmadan SHORT yok"
-  },
-  {
-   "t": 1798684481,
-   "sym": "PLAYUSDT",
-   "event": "VETO",
-   "detail": "BTC ters yonde sert rejim kirilimi (BTC 4s: yukselis, 1s yapi: karisik, SERT yukari kirilim)"
-  },
-  {
-   "t": 1798684485,
-   "sym": "HBARUSDT",
-   "event": "VETO",
-   "detail": "guclu HTF direnc bolgesinde (0.046741); kirilim/hold olmadan LONG yok"
-  },
-  {
-   "t": 1798684492,
-   "sym": "1000SHIBUSDT",
-   "event": "VETO",
-   "detail": "guclu HTF destek bolgesinde (0.00306564); kirilim/hold olmadan SHORT yok"
-  },
-  {
-   "t": 1798684497,
-   "sym": "APTUSDT",
-   "event": "VETO",
-   "detail": "guclu HTF direnc bolgesinde (0.33753); kirilim/hold olmadan LONG yok"
-  },
-  {
-   "t": 1798684501,
-   "sym": "TRXUSDT",
-   "event": "VETO",
-   "detail": "guclu HTF destek bolgesinde (0.284983); kirilim/hold olmadan SHORT yok"
-  },
-  {
-   "t": 1798684506,
-   "sym": "ICPUSDT",
-   "event": "VETO",
-   "detail": "guclu HTF direnc bolgesinde (1.47081); kirilim/hold olmadan LONG yok"
-  },
-  {
-   "t": 1798684514,
-   "sym": "TIAUSDT",
-   "event": "VETO",
-   "detail": "guclu HTF direnc bolgesinde (0.2545); kirilim/hold olmadan LONG yok"
-  },
-  {
-   "t": 1798684518,
-   "sym": "EVAAUSDT",
-   "event": "VETO",
-   "detail": "guclu HTF destek bolgesinde (0.424231); kirilim/hold olmadan SHORT yok"
-  },
-  {
-   "t": 1798684534,
-   "sym": "ETCUSDT",
-   "event": "VETO",
-   "detail": "guclu HTF direnc bolgesinde (4.85289); kirilim/hold olmadan LONG yok"
-  },
-  {
-   "t": 1798684550,
-   "sym": "PROVEUSDT",
-   "event": "PUMP_ALERT",
-   "detail": "vol 14.4x, 3h %39.5"
-  },
   {
    "t": 1798713522,
    "sym": "LTCUSDT",
@@ -1616,6 +1478,114 @@
    "sym": "ICPUSDT",
    "event": "EARLY",
    "detail": "SHORT @ 1.389"
+  },
+  {
+   "t": 1798790794,
+   "sym": "ARBUSDT",
+   "event": "EXPIRED_SILENT",
+   "detail": "pretrade expired"
+  },
+  {
+   "t": 1798790797,
+   "sym": "XMRUSDT",
+   "event": "VETO",
+   "detail": "guclu HTF direnc bolgesinde (400.471); kirilim/hold olmadan LONG yok"
+  },
+  {
+   "t": 1798790798,
+   "sym": "YBUSDT",
+   "event": "EXPIRED_SILENT",
+   "detail": "pretrade expired"
+  },
+  {
+   "t": 1798790802,
+   "sym": "FILUSDT",
+   "event": "VETO",
+   "detail": "guclu HTF direnc bolgesinde (0.463386); kirilim/hold olmadan LONG yok"
+  },
+  {
+   "t": 1798790806,
+   "sym": "ADAUSDT",
+   "event": "VETO",
+   "detail": "guclu HTF direnc bolgesinde (0.126449); kirilim/hold olmadan LONG yok"
+  },
+  {
+   "t": 1798790810,
+   "sym": "WLDUSDT",
+   "event": "VETO",
+   "detail": "guclu HTF direnc bolgesinde (0.238345); kirilim/hold olmadan LONG yok"
+  },
+  {
+   "t": 1798790818,
+   "sym": "ICPUSDT",
+   "event": "VETO",
+   "detail": "structural geometry minimum risk/R:R kosullarini saglamiyor"
+  },
+  {
+   "t": 1798790865,
+   "sym": "BNBUSDT",
+   "event": "VETO",
+   "detail": "structural geometry minimum risk/R:R kosullarini saglamiyor"
+  },
+  {
+   "t": 1798790871,
+   "sym": "C98USDT",
+   "event": "EARLY",
+   "detail": "LONG @ 0.008227"
+  },
+  {
+   "t": 1798790881,
+   "sym": "UNIUSDT",
+   "event": "VETO",
+   "detail": "guclu HTF direnc bolgesinde (4.87236); kirilim/hold olmadan LONG yok"
+  },
+  {
+   "t": 1798790942,
+   "sym": "TIAUSDT",
+   "event": "EARLY",
+   "detail": "LONG @ 0.2548"
+  },
+  {
+   "t": 1798790955,
+   "sym": "EVAAUSDT",
+   "event": "VETO",
+   "detail": "iki yonlu karar motoru SHORT tarafini guclu buldu"
+  },
+  {
+   "t": 1798790962,
+   "sym": "POPCATUSDT",
+   "event": "VETO",
+   "detail": "guclu HTF direnc bolgesinde (0.02612); kirilim/hold olmadan LONG yok"
+  },
+  {
+   "t": 1798790968,
+   "sym": "XPLUSDT",
+   "event": "VETO",
+   "detail": "guclu HTF destek bolgesinde (0.0245527); kirilim/hold olmadan SHORT yok"
+  },
+  {
+   "t": 1798790972,
+   "sym": "MMTUSDT",
+   "event": "VETO",
+   "detail": "guclu HTF destek bolgesinde (0.140872); kirilim/hold olmadan SHORT yok"
+  },
+  {
+   "t": 1798790975,
+   "sym": "CRVUSDT",
+   "event": "VETO",
+   "detail": "guclu HTF direnc bolgesinde (0.12988); kirilim/hold olmadan LONG yok"
+  },
+  {
+   "t": 1798790988,
+   "sym": "BICOUSDT",
+   "event": "PUMP_ALERT",
+   "detail": "vol 5.7x, 3h %12.7"
+  },
+  {
+   "t": 1798790990,
+   "sym": "SPELLUSDT",
+   "event": "PUMP_ALERT",
+   "detail": "vol 5.8x, 3h %10.5"
   }
  ],
  "trades_stats": {
